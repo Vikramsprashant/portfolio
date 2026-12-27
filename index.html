@@ -1,174 +1,110 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>My Personal Site 1.2</title>
-  <link rel="stylesheet" href="CSS\styles.css">
-  <link rel="icon" href="Images\favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Montserrat&family=Pushster&family=Roboto:ital@1&family=Sacramento&display=swap" rel="stylesheet">
-  <!-- font-awesome -->
-  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
-
-  </head>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prashant Vikram Singh | Senior Software Engineer, Java</title>
+<meta name="description" content="Senior Software Engineer building Java and Spring Boot microservices for multi-tenant SaaS and enterprise platforms.">
+<link rel="icon" href="Images/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="CSS/styles.css">
+</head>
 <body>
-  <div class="top-container">
-    <img class="top-cloud" src="Images\cloud.png" alt="cloudImg">
-    <h1>Hi I'm Prashant</h1>
-    <p style="font-size: 1.5rem;">Welcome to my personal site!</p>
-    <img class="bottom-cloud" src="Images\cloud.png" alt="cloudImg">
-    <img src="Images\mountain.png" alt="mountain">
+<nav class="wrap">
+  <a href="#top"><b>Prashant Vikram Singh</b></a>
+  <span><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></span>
+</nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <h1>I build the backend services other product teams rely on.</h1>
+    <p>I’m Prashant, a Senior Software Engineer with about 7 years of experience in Java, Spring Boot and microservices, across higher-education, procurement and master data platforms.</p>
+    <p><a class="btn" href="mailto:prashantvikramsingh1997@gmail.com">Email me</a> <a class="btn alt" href="https://www.linkedin.com/in/prashant-vikram-singh-a21233168/">View LinkedIn</a></p>
   </div>
-  <div class="middle-container">
-    <div class="profile">
-      <img class="profile-img" src="Images\ProfileM.png" alt="">
-      <h2>Hello</h2>
-      <p class="profile-desc">My name is Prashant Vikram Singh.<br> I'm a software developer.</p>
+  <img src="Images/profile.jpg" alt="Prashant Vikram Singh" width="800" height="800">
+</header>
+
+<ul class="wrap stats">
+  <li><b>8</b>shared microservices with REST APIs I develop</li>
+  <li><b>~1M+</b>audit events indexed per month</li>
+  <li><b>100+</b>institutions on the SaaS platform I work on</li>
+</ul>
+
+<main class="wrap">
+<section id="experience">
+  <h2>Experience</h2>
+  <article>
+    <div class="when">Nov 2025 – Present</div>
+    <div>
+      <h3>Senior Software Engineer, TerraDotta Software</h3>
+      <p>Java 21 and Spring Boot microservices for travel, study-abroad and international student products.</p>
+      <ul>
+        <li>Develop REST APIs across 8 shared services used by 6+ product teams.</li>
+        <li>Implemented OAuth2/JWT and permission-based access with Keycloak and Spring Security on 40+ endpoints.</li>
+        <li>Built audit logging APIs indexing ~1M+ events a month in OpenSearch, with sub-second search.</li>
+        <li>Integrated ActiveMQ to move long-running jobs off request paths.</li>
+        <li>Resolved 50+ production and pre-production defects.</li>
+      </ul>
     </div>
-    <hr>
-
-    <div class="prof-exp">
-      <h2>Professional Experience</h2>
-      <div class="skill-row">
-        <img class="computer-img" src="Images\bsslogo.jfif" alt="">
-        <h3>Software Engineer</h3>
-        <p>BirchStreet System <br>
-          Noida, Uttar Pradesh <br>
-          August,2021 - Present </p>
-      </div>
-      <div class="skill-row">
-        <img class="computer-img" src="Images\prospecta.jfif" alt="">
-        <h3>Development Engineer</h3>
-        <p>Prospecta Software Solution Pvt. Ltd.<br>
-          Gurugram,Haryana.<br>
-          May,2020 - July,2021
-        </p>
-      </div>
-      <div class="skill-row">
-        <img class="computer-img" src="Images\prospecta.jfif" alt="">
-        <h3>Research and Development Intern</h3>
-        <p>Prospecta Software Solution Pvt. Ltd.<br>
-          Gurugram,Haryana.<br>
-          Feb,2020 - April,2020
-        </p>
-      </div>
-
+  </article>
+  <article>
+    <div class="when">Aug 2021 – Nov 2025</div>
+    <div>
+      <h3>Java Developer, BirchStreet Systems</h3>
+      <p>Procure-to-pay platform for global hospitality groups.</p>
+      <ul>
+        <li>Built backend features for Accounts Payable and Payments, including 2-way and 3-way invoice matching.</li>
+        <li>Led front-end modernization of 20+ high-traffic screens with AG-Grid and Bootstrap 5.</li>
+        <li>Optimized SQL and stored procedures for multi-property reporting.</li>
+        <li>Resolved 150+ customer-reported defects and production issues.</li>
+      </ul>
     </div>
-
-
-    <hr>
-    <div class="education">
-      <h2>Education</h2>
-      <div class="skill-row">
-        <img class="computer-img" src="Images\graduation.png" alt="">
-        <h3>Bachelor of Technology</h3>
-        <p>in Computer Science and Engineering .</p>
-        <p>Pranveer Singh Institute of Technology <br>
-          Affliated from Dr. A.P.J. Abdul Kalam Technical University. <br>
-          2016-2020 </p>
-      </div>
-      <div class="skill-row">
-        <img class="chillies-img" src="Images\textbook.png" alt="">
-        <h3>Senior Secondary School (XII)</h3>
-        <p>Guru Nanak Public Senior Secondary School <br>
-          CBSE <br>2015
-        </p>
-      </div>
-      <div class="skill-row">
-        <img class="computer-img" src="Images\school.png" alt="">
-        <h3>Higher Secondary School (X)</h3>
-        <p>Guru Nanak Public Senior Secondary School <br>
-          CBSE <br>2013
-        </p>
-      </div>
-
+  </article>
+  <article>
+    <div class="when">Feb 2020 – Aug 2021</div>
+    <div>
+      <h3>Development Engineer, Prospecta</h3>
+      <p>Started as an intern on the MDO and Clarity data management products.</p>
+      <ul>
+        <li>Developed SAP S/4HANA interfaces using XSD contracts and XSLT transformations.</li>
+        <li>Resolved 80+ defects and diagnosed production issues with New Relic and ELK.</li>
+      </ul>
     </div>
-    <hr>
+  </article>
+</section>
 
-    <div class="skills">
-      <h2>My Skills</h2>
-      <div class="skill-row">
-        <img class="computer-img" src="Images\computer.png" alt="">
-        <!--  <h3>Programming Languages</h3> -->
-        <table style="border-spacing :20px;line-height: 1.5;">
-          <thead>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Programming Language: </td>
-              <td>Java</td>
-            </tr>
-            <tr>
-              <td>Scripting Language: </td>
-              <td>JavaScript</td>
-            </tr>
-            <tr>
-              <td>Frontend Designing: </td>
-              <td>HTML, CSS</td>
-            </tr>
-            <tr>
-              <td>Frameworks: </td>
-              <td>Spring , Hibernate</td>
-            </tr>
-          </tbody>
-        </table>
-        <!--  <ul>
-          <li>Java</li>
-          <li>JavaScript</li>
-        </ul>
-        <p>Lorem ipsum dolor sit amet, quis in duis, iaculis id felis. Consectetuer vestibulum, nunc urna lectus, erat ligula. Hendrerit nam, lectus ante, ut lorem eros.</p>
-    -->
-      </div>
-      <div class="skill-row">
-        <img class="chillies-img" src="Images\chillies.png" alt="">
-        <table style="border-spacing :20px;line-height: 1.5;">
-          <thead>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Web Servers: </td>
-              <td>Apache Tomcat v8.5, JBoss Wildfly 10.x</td>
-            </tr>
-            <tr>
-              <td>IDEs: </td>
-              <td>Eclipse, SpingToolSuite-3 , Atom</td>
-            </tr>
-            <tr>
-              <td>Database : </td>
-              <td>Microsoft SQL Server , PL/SQL Developer</td>
-            </tr>
-            <!--    <tr>
-              <td>Frameworks: </td>
-              <td>Spring , Hibernate</td>
-            </tr> -->
-          </tbody>
-        </table>
-        <!--    <h3>Lorem Ipsum Dolor</h3>
-        <p>Lorem ipsum dolor sit amet, mauris sed consectetuer. Etiam et eu, bibendum interdum, lacus quis mauris. Curabitur wisi, quisque vel eu, rutrum nam.</p>
--->
-      </div>
-    </div>
-    <hr>
-    <div class="contact-me">
-      <h2>Get In Touch</h2>
-      <!--  <h3></h3> -->
-      <p class="contact-msg">I'd love to hear from you.<br>Here's how we can connect...</p>
-      <a class="btn" href="mailto:prashantvikramsingh1997@gmail.com"><i class="fas fa-envelope"></i> Contact Me</a>
-    </div>
+<section id="work">
+  <h2>Selected work</h2>
+  <div class="work">
+    <div><h3>Pluggable file storage</h3><p>One codebase over AWS S3 and MinIO, serving both cloud and on-premise deployments and removing a blocker for on-premise contracts.</p></div>
+    <div><h3>Notifications and templates</h3><p>Central transactional email with SendGrid and dynamic templates. New notifications became configuration instead of days of custom code.</p></div>
+    <div><h3>E-signature workflows</h3><p>DocuSign and OCR-based extraction that automate signature collection on compliance forms.</p></div>
+    <div><h3>Blanket Purchase Orders</h3><p>Designed end to end: release tracking, commitment balances and limit validation.</p></div>
   </div>
+</section>
 
+<section id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <dt>Backend</dt><dd>Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, microservices, multi-tenancy, ActiveMQ</dd>
+    <dt>Data</dt><dd>PostgreSQL, SQL Server, Oracle, Redis, OpenSearch, Flyway</dd>
+    <dt>Security and cloud</dt><dd>Keycloak, OAuth2/JWT, AWS S3, MinIO, Docker, CI/CD</dd>
+    <dt>Frontend</dt><dd>JavaScript, jQuery, HTML5, CSS3, Bootstrap 5, AG-Grid, JSP</dd>
+    <dt>Testing and tools</dt><dd>JUnit 5, Mockito, Git, Gradle, Maven, New Relic, ELK, Jira, Claude Code</dd>
+  </dl>
+</section>
 
+<section>
+  <h2>Education</h2>
+  <p><b>B.Tech, Computer Science and Engineering</b><br>Pranveer Singh Institute of Technology, affiliated to Dr. A.P.J. Abdul Kalam Technical University, 2016–2020</p>
+</section>
 
-  <div class="bottom-container">
-    <a class="footer-link" href="https://www.linkedin.com/in/prashant-vikram-singh-a21233168/">LinkedIn</a>
-    <a class="footer-link" href="https://twitter.com/">Twitter</a>
-    <a class="footer-link" href="https://vikramsprashant.github.io/my_cv/">Website</a>
-    <p class="copy-right">© 2021 @Prashant Vikram Singh.</p>
-  </div>
-
+<section id="contact">
+  <h2>Get in touch</h2>
+  <p><a href="mailto:prashantvikramsingh1997@gmail.com">prashantvikramsingh1997@gmail.com</a><br>
+  <a href="https://www.linkedin.com/in/prashant-vikram-singh-a21233168/">LinkedIn</a> and <a href="https://github.com/Vikramsprashant">GitHub</a></p>
+</section>
+</main>
+<footer class="wrap">© 2026 Prashant Vikram Singh</footer>
 </body>
-
 </html>
